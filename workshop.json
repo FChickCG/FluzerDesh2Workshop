@@ -1,4 +1,4 @@
 {
-  "WorkshopClosed": false,
-  "WorkshopClosedText": "Мастерская модов временно закрыта"
+  "WorkshopClosed": true,
+  "WorkshopClosedText": "Мастерская модов закрыта"
 }
